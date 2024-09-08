@@ -1,5 +1,5 @@
 - 1 - [Installation](https://github.com/code3-dev/SyntoraPHP/wiki/01_Installation)
-- 2 - [Routing And Database](https://github.com/code3-dev/SyntoraPHP/wiki/02_Routing)
+- 2 - [Routing](https://github.com/code3-dev/SyntoraPHP/wiki/02_Routing)
 - 3 - [HTTP Request](https://github.com/code3-dev/SyntoraPHP/wiki/03_HTTP-Request)
 - 4 - [CORS](https://github.com/code3-dev/SyntoraPHP/wiki/04_CORS)
 - 5 - [Environment Variables](https://github.com/code3-dev/SyntoraPHP/wiki/05_Environment-Variables)
