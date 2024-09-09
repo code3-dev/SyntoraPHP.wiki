@@ -4,3 +4,4 @@
 - 4 - [CORS](https://github.com/code3-dev/SyntoraPHP/wiki/04_CORS)
 - 5 - [Environment Variables](https://github.com/code3-dev/SyntoraPHP/wiki/05_Environment-Variables)
 - 6 - [Views](https://github.com/code3-dev/SyntoraPHP/wiki/06_Views)
+- 7 - [Database](https://github.com/code3-dev/SyntoraPHP/wiki/07_Database)
